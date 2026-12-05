@@ -98,6 +98,8 @@ document.querySelectorAll('.tabs button').forEach(function (b) {
   }
   document.querySelectorAll('.cats button').forEach(function (b) { b.onclick = function () { apply(b.dataset.k); }; });
   document.querySelectorAll('.tabs button').forEach(function (b) { b.addEventListener('click', function () { apply('all'); }); });
+  var q = (location.search.match(/[?&]c=([A-Za-z0-9_-]+)/) || [])[1];
+  if (q && document.querySelector('.cats button[data-k="' + q + '"]')) apply(q);
 })();
 </script>
 </body>
