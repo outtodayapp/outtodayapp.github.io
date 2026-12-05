@@ -16,50 +16,50 @@
 <style>
   * { box-sizing: border-box; }
   [hidden] { display: none !important; }
-  body { margin:0; background:#0D1B33; color:#EAF1FF; font:16px/1.45 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  body { margin:0; background:#16284E; color:#EAF1FF; font:16px/1.45 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
   main { max-width:1000px; margin:0 auto; padding:24px 16px 40px; }
-  h1 { font-size:28px; margin:0; } .date { color:#9FB3D6; margin:4px 0 16px; }
+  h1 { font-size:28px; margin:0; } .date { color:#AFC2E2; margin:4px 0 16px; }
   h2 { font-size:21px; margin:18px 0 4px; } h3 { font-size:16px; color:#A9C6FF; margin:18px 0 8px; }
   .tabs { display:flex; flex-wrap:wrap; gap:8px; padding-bottom:4px; }
-  .tabs button { flex:none; border:1.5px solid #3A5A9A; background:#14284D; color:#EAF1FF; border-radius:999px; padding:7px 14px; font:inherit; font-weight:600; cursor:pointer; }
-  .tabs button.on { background:#8FB4FF; color:#0D1B33; border-color:#8FB4FF; }
-  .ev { display:flex; gap:12px; align-items:center; background:#1C3A7A; border-radius:14px; padding:10px; margin:8px 0; color:inherit; text-decoration:none; }
-  .ev img, .noimg { flex:none; width:56px; height:84px; object-fit:cover; border-radius:10px; background:#14284D; }
+  .tabs button { flex:none; border:1.5px solid #4A6AA6; background:#1E3560; color:#EAF1FF; border-radius:999px; padding:7px 14px; font:inherit; font-weight:600; cursor:pointer; }
+  .tabs button.on { background:#FFBE82; color:#16284E; border-color:#FFBE82; }
+  .ev { display:flex; gap:12px; align-items:center; background:#24406E; border-radius:14px; padding:10px; margin:8px 0; color:inherit; text-decoration:none; }
+  .ev img, .noimg { flex:none; width:56px; height:84px; object-fit:cover; border-radius:10px; background:#1E3560; }
   .noimg { display:flex !important; align-items:center; justify-content:center; font-size:30px; }
   .ev span { display:flex; flex-direction:column; min-width:0; }
   .ev b { font-size:16px; } .ev small { color:#B7CEFF; font-size:13px; }
-  .app { margin-top:26px; background:#14284D; border-radius:14px; padding:16px; text-align:center; color:#B7CEFF; }
-  footer { margin-top:20px; text-align:center; font-size:14px; color:#9FB3D6; } footer a { color:#8FB4FF; }
-  .getapp { display:flex; align-items:center; gap:12px; background:#14284D; border:1.5px solid #3A5A9A; border-radius:14px; padding:10px 12px; margin:0 0 18px; }
+  .app { margin-top:26px; background:#1E3560; border-radius:14px; padding:16px; text-align:center; color:#B7CEFF; }
+  footer { margin-top:20px; text-align:center; font-size:14px; color:#AFC2E2; } footer a { color:#FFBE82; }
+  .getapp { display:flex; align-items:center; gap:12px; background:#1E3560; border:1.5px solid #4A6AA6; border-radius:14px; padding:10px 12px; margin:0 0 18px; }
   .getapp img { width:44px; height:44px; border-radius:10px; flex:none; }
   .getapp div { flex:1; min-width:0; font-size:14px; color:#B7CEFF; } .getapp b { color:#EAF1FF; display:block; font-size:15px; }
-  .getapp a { flex:none; background:#8FB4FF; color:#0D1B33; font-weight:700; text-decoration:none; border-radius:10px; padding:8px 12px; font-size:14px; }
-  .getapp .soon { flex:none; color:#9FB3D6; font-size:13px; font-weight:600; }
-  .share { display:inline-block; background:#25D366; color:#0D1B33; font-weight:700; text-decoration:none; border-radius:10px; padding:8px 14px; margin:0 6px 8px 0; }
-  .share.ghost { background:#14284D; color:#EAF1FF; border:1.5px solid #3A5A9A; }
+  .getapp a { flex:none; background:#FFBE82; color:#16284E; font-weight:700; text-decoration:none; border-radius:10px; padding:8px 12px; font-size:14px; }
+  .getapp .soon { flex:none; color:#AFC2E2; font-size:13px; font-weight:600; }
+  .share { display:inline-block; background:#25D366; color:#16284E; font-weight:700; text-decoration:none; border-radius:10px; padding:8px 14px; margin:0 6px 8px 0; }
+  .share.ghost { background:#1E3560; color:#EAF1FF; border:1.5px solid #4A6AA6; }
   @media (min-width:760px) { section { display:grid; grid-template-columns:1fr 1fr; column-gap:12px; } section h2, section h3 { grid-column:1/-1; } }
 
   .brand { display:flex; align-items:center; gap:12px; margin:0 0 14px; }
   .brand img { width:46px; height:46px; border-radius:12px; }
   .brand span { font-size:34px; font-weight:900; letter-spacing:-0.5px; color:#EAF1FF; }
   h1 { font-size:24px; } h3 { color:#EAF1FF; font-size:18px; }
-  .tabs button { border:1.5px solid #24385C; background:#1B2D4F; padding:8px 15px; }
+  .tabs button { border:1.5px solid #33507F; background:#24406E; padding:8px 15px; }
   .tabs button::before { content:"\1F4CD  "; }
-  .tabs button.on { background:#1B2D4F; color:#EAF1FF; border-color:#8FB4FF; box-shadow:0 0 0 1px #8FB4FF inset; }
+  .tabs button.on { background:#24406E; color:#EAF1FF; border-color:#FFBE82; box-shadow:0 0 0 1px #FFBE82 inset; }
   .cats { display:flex; gap:4px; overflow-x:auto; padding:12px 0 4px; scrollbar-width:none; }
   .cats::-webkit-scrollbar { display:none; }
   .cats button { flex:none; width:clamp(96px, calc((100vw - 24px) / 3.5), 132px); background:none; border:0; color:#EAF1FF; font:14px/1.2 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; padding:0; }
   .cats i { display:flex; align-items:center; justify-content:center; width:78px; height:78px; margin:0 auto 6px; border-radius:22px;
             font-style:normal; font-size:38px; border:2px solid transparent; }
   .cats button.on i { border-color:#EAF1FF; } .cats button.on { font-weight:700; }
-  .ev { align-items:center; gap:14px; padding:12px; border-radius:18px; margin:10px 0; background:var(--c,#1C3A7A); }
+  .ev { align-items:center; gap:14px; padding:12px; border-radius:18px; margin:10px 0; background:var(--c,#24406E); }
   .ev img, .ev .noimg { width:63px; height:94px; border-radius:12px; }
   .ev b { color:var(--t,#EAF1FF); font-size:17px; line-height:1.25; margin:3px 0 3px; }
   .ev small { color:var(--s,#B7CEFF); font-size:13.5px; }
   .pills { display:flex !important; flex-direction:row !important; flex-wrap:wrap; gap:6px; align-self:flex-start; }
   .pill { flex:none; }
   .pill { font-size:11px; font-weight:700; border-radius:9px; padding:1px 8px; border:1.5px solid var(--a,#A9C6FF); color:var(--a,#A9C6FF); }
-  .pill.free { background:#7CF0C0; border-color:#7CF0C0; color:#0D1B33; }
+  .pill.free { background:#7CF0C0; border-color:#7CF0C0; color:#16284E; }
 </style>
 <link rel="canonical" href="https://outtodayapp.github.io/things-to-do-fujairah.html">
 <link rel="alternate" hreflang="en" href="https://outtodayapp.github.io/things-to-do-fujairah.html">
@@ -70,15 +70,15 @@
 <body>
 <main>
   <style>.getapp{padding:14px 16px;gap:16px;margin-bottom:20px}.getapp img{width:64px;height:64px;border-radius:14px}.getapp div{font-size:15px}.getapp b{font-size:32px;font-weight:900;letter-spacing:-0.5px;line-height:1.1;margin-bottom:2px}.getapp .soon{font-size:14px}@media(max-width:480px){.getapp{gap:12px;padding:12px}.getapp img{width:52px;height:52px}.getapp b{font-size:26px}.getapp div{font-size:13px}.getapp .soon{font-size:12px;max-width:56px;text-align:center}}</style>
-  <nav class="langs" aria-label="Language"><b>EN</b><a href="ar/things-to-do-fujairah.html" hreflang="ar">العربية</a></nav><style>.langs{display:flex;justify-content:flex-end;gap:8px;margin:0 0 10px}.langs a,.langs b{display:inline-block;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1.5px solid #3A5A9A}.langs a{color:#B7CEFF;background:#14284D}.langs b{color:#0D1B33;background:#8FB4FF;border-color:#8FB4FF}</style><div class="getapp"><img src="apple-touch-icon.png" alt="OutToday app"><div><b>OutToday</b>Events, deals &amp; places. All in one app.</div><span class="soon">Coming soon</span></div>
+  <nav class="langs" aria-label="Language"><b>EN</b><a href="ar/things-to-do-fujairah.html" hreflang="ar">العربية</a></nav><style>.langs{display:flex;justify-content:flex-end;gap:8px;margin:0 0 10px}.langs a,.langs b{display:inline-block;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1.5px solid #4A6AA6}.langs a{color:#B7CEFF;background:#1E3560}.langs b{color:#16284E;background:#FFBE82;border-color:#FFBE82}</style><div class="getapp"><img src="apple-touch-icon.png" alt="OutToday app"><div><b>OutToday</b>Events, deals &amp; places. All in one app.</div><span class="soon">Coming soon</span></div>
   <h1>Things to do in Fujairah today &amp; this weekend</h1>
   <p class="date">Saturday 5 December · updated every day</p>
   <p><a class="share" href="https://wa.me/?text=%F0%9F%93%8D%20%2AThings%20to%20do%20in%20Fujairah%2A%20today%20%26%20this%20weekend%0A%F0%9F%91%89%20https%3A//outtodayapp.github.io/things-to-do-fujairah.html%3Fd%3D2026-12-05">Share on WhatsApp</a> <a class="share ghost" href="index.html">What's on today</a></p>
-  <nav class="cats"><button class="on" data-k="all"><i style="background:#1B2D4F;border-color:#EAF1FF">✨</i>All</button><button data-k="sport"><i style="background:#0F5A44">🏅</i>Sport</button><button data-k="family"><i style="background:#33425A">👨‍👩‍👧</i>Family &amp; Kids</button></nav>
-  <section><h3>Today in Fujairah</h3><a class="ev" data-k="sport" style="--c:#0F5A44;--t:#E6FBF3;--s:#A8E8D0;--a:#8FE3C3" href="e/event-cab8c08c-03fe-4513-9ace-536f0efdae54.html"><img src="img/powerboat-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Sport</span></span><b>XCAT World Championship: Fujairah Grand Prix</b><small>Fri 4 Dec 2026 – Sun 6 Dec 2026</small><small>Fujairah International Marine Club, Corniche</small></span></a><a class="ev" data-k="sport" style="--c:#0F5A44;--t:#E6FBF3;--s:#A8E8D0;--a:#8FE3C3" href="e/event-01ffdd6f-fc1f-443f-b600-aefba45df828.html"><img src="img/padel-3.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Sport</span></span><b>Beginners Padel Tournament</b><small>Sat 5 Dec 2026 · 10:00</small><small>Jaz Miramar Al Aqah</small></span></a><a class="ev" data-k="sport" data-kid=1 style="--c:#0F5A44;--t:#E6FBF3;--s:#A8E8D0;--a:#8FE3C3" href="e/event-dc92c33b-22f7-4792-9ac4-7662d09eece6.html"><img src="img/horseshow-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Sport</span></span><b>Fujairah International Arabian Horse Championship</b><small>Fri 4 Dec 2026 – Sun 6 Dec 2026</small><small>Al Hulaifat, next to City Centre Fujairah</small></span></a><h3>This weekend in Fujairah</h3><a class="ev" data-k="family" data-kid=1 style="--c:#33425A;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-1d6dab46-3c7d-4c52-b1cb-aabce9e0b86f.html"><img src="img/xmas-34.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family &amp; Kids</span></span><b>Christmas Tree Lighting Ceremony at Fairmont Fujairah</b><small>Sun 6 Dec 2026 · 18:00</small><small>Fairmont Fujairah Beach Resort</small></span></a><a class="ev" data-k="family" data-kid=1 style="--c:#33425A;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-872a5b54-3982-4b90-a623-3d329d1d7150.html"><img src="img/xmas-61.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family &amp; Kids</span><span class="pill free">FREE</span></span><b>Annual Christmas Tree Lighting Celebration</b><small>Sun 6 Dec 2026 · 19:00</small><small>Radisson Blu Resort Fujairah · Free</small></span></a><h3>With the kids</h3><a class="ev" data-k="family" data-kid=1 style="--c:#33425A;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-9cf4942a-86f4-4d7d-8a3a-b285a45580c5.html"><img src="img/xmas-80.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family &amp; Kids</span></span><b>Christmas Tree Lighting</b><small>Fri 11 Dec 2026 · 17:00</small><small>Fujairah Rotana Resort &amp; Spa</small></span></a><a class="ev" data-k="family" data-kid=1 style="--c:#33425A;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-d4a203fb-e9b9-42d5-b331-24f9928ab29f.html"><img src="img/xmas-72.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family &amp; Kids</span></span><b>Christmas Tree Lighting Ceremony</b><small>Sat 12 Dec 2026 · 18:00</small><small>Al Bahar Hotel &amp; Resort</small></span></a></section>
+  <nav class="cats"><button class="on" data-k="all"><i style="background:#24406E;border-color:#EAF1FF">✨</i>All</button><button data-k="sport"><i style="background:#176B53">🏅</i>Sport</button><button data-k="family"><i style="background:#237EB5">👨‍👩‍👧</i>Family &amp; Kids</button></nav>
+  <section><h3>Today in Fujairah</h3><a class="ev" data-k="sport" style="--c:#176B53;--t:#E6FBF3;--s:#A8E8D0;--a:#8FE3C3" href="e/event-cab8c08c-03fe-4513-9ace-536f0efdae54.html"><img src="img/powerboat-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Sport</span></span><b>XCAT World Championship: Fujairah Grand Prix</b><small>Fri 4 Dec 2026 – Sun 6 Dec 2026</small><small>Fujairah International Marine Club, Corniche</small></span></a><a class="ev" data-k="sport" style="--c:#176B53;--t:#E6FBF3;--s:#A8E8D0;--a:#8FE3C3" href="e/event-01ffdd6f-fc1f-443f-b600-aefba45df828.html"><img src="img/padel-3.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Sport</span></span><b>Beginners Padel Tournament</b><small>Sat 5 Dec 2026 · 10:00</small><small>Jaz Miramar Al Aqah</small></span></a><a class="ev" data-k="sport" data-kid=1 style="--c:#176B53;--t:#E6FBF3;--s:#A8E8D0;--a:#8FE3C3" href="e/event-dc92c33b-22f7-4792-9ac4-7662d09eece6.html"><img src="img/horseshow-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Sport</span></span><b>Fujairah International Arabian Horse Championship</b><small>Fri 4 Dec 2026 – Sun 6 Dec 2026</small><small>Al Hulaifat, next to City Centre Fujairah</small></span></a><h3>This weekend in Fujairah</h3><a class="ev" data-k="family" data-kid=1 style="--c:#237EB5;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-1d6dab46-3c7d-4c52-b1cb-aabce9e0b86f.html"><img src="img/xmas-34.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family &amp; Kids</span></span><b>Christmas Tree Lighting Ceremony at Fairmont Fujairah</b><small>Sun 6 Dec 2026 · 18:00</small><small>Fairmont Fujairah Beach Resort</small></span></a><a class="ev" data-k="family" data-kid=1 style="--c:#237EB5;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-872a5b54-3982-4b90-a623-3d329d1d7150.html"><img src="img/xmas-61.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family &amp; Kids</span><span class="pill free">FREE</span></span><b>Annual Christmas Tree Lighting Celebration</b><small>Sun 6 Dec 2026 · 19:00</small><small>Radisson Blu Resort Fujairah · Free</small></span></a><h3>With the kids</h3><a class="ev" data-k="family" data-kid=1 style="--c:#237EB5;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-9cf4942a-86f4-4d7d-8a3a-b285a45580c5.html"><img src="img/xmas-80.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family &amp; Kids</span></span><b>Christmas Tree Lighting</b><small>Fri 11 Dec 2026 · 17:00</small><small>Fujairah Rotana Resort &amp; Spa</small></span></a><a class="ev" data-k="family" data-kid=1 style="--c:#237EB5;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-d4a203fb-e9b9-42d5-b331-24f9928ab29f.html"><img src="img/xmas-72.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family &amp; Kids</span></span><b>Christmas Tree Lighting Ceremony</b><small>Sat 12 Dec 2026 · 18:00</small><small>Al Bahar Hotel &amp; Resort</small></span></a></section>
   <div class="app"><b style="color:#EAF1FF">See everything in the OutToday app</b><br>All events, places, brunches, happy hours and day passes, with maps and filters. Coming soon to Google Play and the App Store.</div>
   <footer><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="https://www.instagram.com/outtodayapp">Instagram</a> · <a href="https://www.facebook.com/outtodayapp">Facebook</a></footer>
-<nav class="seo" aria-label="Popular searches"><h3>Popular searches</h3><p><a href="free-things-to-do-fujairah.html">Free things to do in Fujairah</a> · <a href="kids-activities-fujairah.html">Kids activities in Fujairah</a> · <a href="pool-day-pass-fujairah.html">Pool &amp; beach day passes in Fujairah</a> · <a href="christmas-events-fujairah-2026.html">Christmas events in Fujairah 2026</a> · <a href="new-years-eve-fujairah-2026.html">New Year's Eve in Fujairah 2026</a></p></nav><style>.seo{margin:30px 0 10px;color:#9FB3D6;font-size:14px}.seo h3{font-size:18px;color:#EAF1FF}.seo a{color:#B7CEFF}.seo p{margin:6px 0;line-height:1.7}</style>
+<nav class="seo" aria-label="Popular searches"><h3>Popular searches</h3><p><a href="free-things-to-do-fujairah.html">Free things to do in Fujairah</a> · <a href="kids-activities-fujairah.html">Kids activities in Fujairah</a> · <a href="pool-day-pass-fujairah.html">Pool &amp; beach day passes in Fujairah</a> · <a href="christmas-events-fujairah-2026.html">Christmas events in Fujairah 2026</a> · <a href="new-years-eve-fujairah-2026.html">New Year's Eve in Fujairah 2026</a></p></nav><style>.seo{margin:30px 0 10px;color:#AFC2E2;font-size:14px}.seo h3{font-size:18px;color:#EAF1FF}.seo a{color:#B7CEFF}.seo p{margin:6px 0;line-height:1.7}</style>
 </main>
 <script>
 document.querySelectorAll('.tabs button').forEach(function (b) {
