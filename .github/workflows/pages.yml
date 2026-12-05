@@ -22,5 +22,5 @@ jobs:
       - run: |
           rm -rf bots
           git config user.name "OutToday bot" && git config user.email "noreply@outtodayapp.github.io"
-          git add -A e img index.html weekend.html things-to-do-*.html sitemap.xml robots.txt
+          git add -A e img *.html sitemap.xml robots.txt  # 5.12: także strony tematów (brunch-dubai.html itd.)
           git diff --cached --quiet || (git commit -qm "Strony wpisów: aktualizacja" && git push -q)
