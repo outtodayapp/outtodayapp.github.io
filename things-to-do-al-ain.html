@@ -38,17 +38,40 @@
   .share { display:inline-block; background:#25D366; color:#0D1B33; font-weight:700; text-decoration:none; border-radius:10px; padding:8px 14px; margin:0 6px 8px 0; }
   .share.ghost { background:#14284D; color:#EAF1FF; border:1.5px solid #3A5A9A; }
   @media (min-width:760px) { section { display:grid; grid-template-columns:1fr 1fr; column-gap:12px; } section h2, section h3 { grid-column:1/-1; } }
+
+  .brand { display:flex; align-items:center; gap:12px; margin:0 0 14px; }
+  .brand img { width:46px; height:46px; border-radius:12px; }
+  .brand span { font-size:34px; font-weight:900; letter-spacing:-0.5px; color:#EAF1FF; }
+  h1 { font-size:24px; } h3 { color:#EAF1FF; font-size:18px; }
+  .tabs button { border:1.5px solid #24385C; background:#1B2D4F; padding:8px 15px; }
+  .tabs button::before { content:"\1F4CD  "; }
+  .tabs button.on { background:#1B2D4F; color:#EAF1FF; border-color:#8FB4FF; box-shadow:0 0 0 1px #8FB4FF inset; }
+  .cats { display:flex; gap:4px; overflow-x:auto; padding:12px 0 4px; scrollbar-width:none; }
+  .cats::-webkit-scrollbar { display:none; }
+  .cats button { flex:none; width:70px; background:none; border:0; color:#EAF1FF; font:12px/1.2 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; padding:0; }
+  .cats i { display:flex; align-items:center; justify-content:center; width:46px; height:46px; margin:0 auto 4px; border-radius:13px;
+            font-style:normal; font-size:22px; border:2px solid transparent; }
+  .cats button.on i { border-color:#EAF1FF; } .cats button.on { font-weight:700; }
+  .ev { align-items:center; gap:14px; padding:12px; border-radius:18px; margin:10px 0; background:var(--c,#1C3A7A); }
+  .ev img, .ev .noimg { width:63px; height:94px; border-radius:12px; }
+  .ev b { color:var(--t,#EAF1FF); font-size:17px; line-height:1.25; margin:3px 0 3px; }
+  .ev small { color:var(--s,#B7CEFF); font-size:13.5px; }
+  .pills { display:flex !important; flex-direction:row !important; flex-wrap:wrap; gap:6px; align-self:flex-start; }
+  .pill { flex:none; }
+  .pill { font-size:11px; font-weight:700; border-radius:9px; padding:1px 8px; border:1.5px solid var(--a,#A9C6FF); color:var(--a,#A9C6FF); }
+  .pill.free { background:#7CF0C0; border-color:#7CF0C0; color:#0D1B33; }
 </style>
 <link rel="canonical" href="https://outtodayapp.github.io/things-to-do-al-ain.html">
 </head>
 <body>
 <main>
+  <div class="brand"><img src="apple-touch-icon.png" alt=""><span>OutToday</span></div>
   <div class="getapp"><img src="apple-touch-icon.png" alt="OutToday app"><div><b>OutToday app</b>Events, deals &amp; places. All in one app.</div><span class="soon">Coming soon</span></div>
   <h1>Things to do in Al Ain today &amp; this weekend</h1>
   <p class="date">Saturday 5 December · updated every day</p>
   <p><a class="share" href="https://wa.me/?text=Things%20to%20do%20in%20Al%20Ain%3A%20https%3A//outtodayapp.github.io/things-to-do-al-ain.html">Share on WhatsApp</a> <a class="share ghost" href="index.html">What's on today</a></p>
-  <nav class="tabs"></nav>
-  <section><h3>Today in Al Ain</h3><a class="ev" href="e/event-5d091d6b-99b5-47b6-bf08-de0ff76ab0bd.html"><span class="noimg">🎉</span><span><b>Eid Al Etihad Celebration at Al Foah Mall</b><small>Sat 5 Dec 2026 – Sun 6 Dec 2026 · 17:00</small><small>Al Foah Mall</small></span></a><a class="ev" href="e/event-bdf87932-298a-4d53-aa52-a4469b85316d.html"><img src="img/lm_p_al_ain_museum-1.jpg" alt="" loading="lazy"><span><b>Ain Al Thuraya Festival</b><small>Fri 27 Nov 2026 – Sun 6 Dec 2026</small><small>Al Ain Museum · From AED 100</small></span></a><a class="ev" href="e/event-ed96f967-bfb6-47a8-9ab9-bd7806fe3198.html"><img src="img/daytrips-1.jpg" alt="" loading="lazy"><span><b>Jebel Hafeet Winter BBQ, Bonfire &amp; Games (Meetup)</b><small>Sat 5 Dec 2026 · 15:00</small><small>Jebel Hafeet · Cost 150-200AED per person with carpooling</small></span></a><a class="ev" href="e/event-edbd6d1f-4082-4e57-b3f4-3a3b803e36fc.html"><img src="img/xmas-74.jpg" alt="" loading="lazy"><span><b>Magical Christmas Tree Lighting</b><small>Sat 5 Dec 2026 · 19:00</small><small>Danat Al Ain Resort</small></span></a><a class="ev" href="e/event-d6d4e76a-6054-4097-98f9-db234e06e945.html"><img src="img/indian_dance-60.jpg" alt="" loading="lazy"><span><b>Ramayana – Indian Classical Dance Ensemble at Hili Oasis</b><small>Sat 5 Dec 2026 · 19:00</small><small>Hili Oasis · Free entry</small></span></a><a class="ev" href="e/event-2e760bdb-6e43-4f0e-984e-96b75b15d159.html"><img src="img/running-3.jpg" alt="" loading="lazy"><span><b>Emirates Villages Run Series: Al Shuwaib (final)</b><small>Sat 5 Dec 2026</small><small>Al Shuwaib Family Park, Al Shuwaib</small></span></a><a class="ev" href="e/event-022f7691-5353-4534-918a-5413f3a5eeda.html"><img src="img/walking_tour-1.jpg" alt="" loading="lazy"><span><b>Public Art Abu Dhabi Biennial: guided walking tours (Al Ain)</b><small>Thu 19 Nov 2026 – Mon 15 Feb 2027</small><small>Al Qattara Oasis meeting point · From AED 40</small></span></a><h3>This weekend in Al Ain</h3><a class="ev" href="e/event-ee161460-39ce-45e5-93e7-37153be385d1.html"><img src="img/xmas-6.jpg" alt="" loading="lazy"><span><b>Gingerbread House Christmas Fun</b><small>Fri 11 Dec 2026 · 17:00</small><small>Danat Al Ain Resort · AED 79 per child</small></span></a><h3>With the kids</h3><a class="ev" href="e/event-a02e6a7f-a3ac-4e82-9f2e-3d61c5a890ff.html"><img src="img/rafting-1.jpg" alt="" loading="lazy"><span><b>Winter Camp 2026</b><small>Mon 14 Dec 2026 – Fri 25 Dec 2026 · 09:00</small><small>Al Ain Adventure</small></span></a></section>
+  <nav class="cats"><button class="on" data-k="all"><i style="background:#1B2D4F;border-color:#EAF1FF">✨</i>All</button><button data-k="festivals"><i style="background:#7A1F5C">🎉</i>Festivals</button><button data-k="nature"><i style="background:#3A5F0E">🌿</i>Outdoors</button><button data-k="family"><i style="background:#33425A">👨‍👩‍👧</i>Family</button><button data-k="culture"><i style="background:#1C3A7A">🎨</i>Art</button><button data-k="sport"><i style="background:#0F5A44">🏅</i>Sport</button></nav>
+  <section><h3>Today in Al Ain</h3><a class="ev" data-k="festivals" style="--c:#7A1F5C;--t:#FFEAF6;--s:#FFBFE3;--a:#FFADDB" href="e/event-5d091d6b-99b5-47b6-bf08-de0ff76ab0bd.html"><span class="noimg">🎉</span><span><span class="pills"><span class="pill">Festivals</span></span><b>Eid Al Etihad Celebration at Al Foah Mall</b><small>Sat 5 Dec 2026 – Sun 6 Dec 2026 · 17:00</small><small>Al Foah Mall</small></span></a><a class="ev" data-k="festivals" style="--c:#7A1F5C;--t:#FFEAF6;--s:#FFBFE3;--a:#FFADDB" href="e/event-bdf87932-298a-4d53-aa52-a4469b85316d.html"><img src="img/lm_p_al_ain_museum-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Festivals</span></span><b>Ain Al Thuraya Festival</b><small>Fri 27 Nov 2026 – Sun 6 Dec 2026</small><small>Al Ain Museum · From AED 100</small></span></a><a class="ev" data-k="nature" style="--c:#3A5F0E;--t:#F0FADF;--s:#CDEBA0;--a:#BFE38A" href="e/event-ed96f967-bfb6-47a8-9ab9-bd7806fe3198.html"><img src="img/daytrips-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Outdoors</span></span><b>Jebel Hafeet Winter BBQ, Bonfire &amp; Games (Meetup)</b><small>Sat 5 Dec 2026 · 15:00</small><small>Jebel Hafeet · Cost 150-200AED per person with carpooling</small></span></a><a class="ev" data-k="family" style="--c:#33425A;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-edbd6d1f-4082-4e57-b3f4-3a3b803e36fc.html"><img src="img/xmas-74.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family</span></span><b>Magical Christmas Tree Lighting</b><small>Sat 5 Dec 2026 · 19:00</small><small>Danat Al Ain Resort</small></span></a><a class="ev" data-k="culture" style="--c:#1C3A7A;--t:#EAF1FF;--s:#B7CEFF;--a:#A9C6FF" href="e/event-d6d4e76a-6054-4097-98f9-db234e06e945.html"><img src="img/indian_dance-60.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Art</span><span class="pill free">FREE</span></span><b>Ramayana – Indian Classical Dance Ensemble at Hili Oasis</b><small>Sat 5 Dec 2026 · 19:00</small><small>Hili Oasis · Free entry</small></span></a><a class="ev" data-k="sport" style="--c:#0F5A44;--t:#E6FBF3;--s:#A8E8D0;--a:#8FE3C3" href="e/event-2e760bdb-6e43-4f0e-984e-96b75b15d159.html"><img src="img/running-3.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Sport</span></span><b>Emirates Villages Run Series: Al Shuwaib (final)</b><small>Sat 5 Dec 2026</small><small>Al Shuwaib Family Park, Al Shuwaib</small></span></a><a class="ev" data-k="culture" style="--c:#1C3A7A;--t:#EAF1FF;--s:#B7CEFF;--a:#A9C6FF" href="e/event-022f7691-5353-4534-918a-5413f3a5eeda.html"><img src="img/walking_tour-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Art</span></span><b>Public Art Abu Dhabi Biennial: guided walking tours (Al Ain)</b><small>Thu 19 Nov 2026 – Mon 15 Feb 2027</small><small>Al Qattara Oasis meeting point · From AED 40</small></span></a><h3>This weekend in Al Ain</h3><a class="ev" data-k="family" style="--c:#33425A;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-ee161460-39ce-45e5-93e7-37153be385d1.html"><img src="img/xmas-6.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family</span></span><b>Gingerbread House Christmas Fun</b><small>Fri 11 Dec 2026 · 17:00</small><small>Danat Al Ain Resort · AED 79 per child</small></span></a><h3>With the kids</h3><a class="ev" data-k="family" style="--c:#33425A;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-a02e6a7f-a3ac-4e82-9f2e-3d61c5a890ff.html"><img src="img/rafting-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family</span></span><b>Winter Camp 2026</b><small>Mon 14 Dec 2026 – Fri 25 Dec 2026 · 09:00</small><small>Al Ain Adventure</small></span></a></section>
   <div class="app"><b style="color:#EAF1FF">See everything in the OutToday app</b><br>All events, places, brunches, happy hours and day passes, with maps and filters. Coming soon to Google Play and the App Store.</div>
   <footer><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="https://www.instagram.com/outtodayapp">Instagram</a> · <a href="https://www.facebook.com/outtodayapp">Facebook</a></footer>
 </main>
@@ -59,6 +82,23 @@ document.querySelectorAll('.tabs button').forEach(function (b) {
     document.querySelectorAll('main section').forEach(function (s) { s.hidden = s.id !== b.dataset.c; });
   };
 });
+</script>
+<script>
+(function () {
+  function vis() { return Array.prototype.find.call(document.querySelectorAll('main section'), function (s) { return !s.hidden; }); }
+  function apply(c) {
+    document.querySelectorAll('.cats button').forEach(function (x) { x.classList.toggle('on', x.dataset.k === c); });
+    var sec = vis(); if (!sec) return;
+    sec.querySelectorAll('.ev').forEach(function (a) { a.hidden = c !== 'all' && a.dataset.k !== c; });
+    sec.querySelectorAll('h3').forEach(function (h) {
+      var n = h.nextElementSibling, any = false;
+      while (n && n.tagName !== 'H3') { if (n.classList.contains('ev') && !n.hidden) any = true; n = n.nextElementSibling; }
+      h.hidden = !any;
+    });
+  }
+  document.querySelectorAll('.cats button').forEach(function (b) { b.onclick = function () { apply(b.dataset.k); }; });
+  document.querySelectorAll('.tabs button').forEach(function (b) { b.addEventListener('click', function () { apply('all'); }); });
+})();
 </script>
 </body>
 </html>

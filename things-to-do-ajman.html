@@ -38,17 +38,40 @@
   .share { display:inline-block; background:#25D366; color:#0D1B33; font-weight:700; text-decoration:none; border-radius:10px; padding:8px 14px; margin:0 6px 8px 0; }
   .share.ghost { background:#14284D; color:#EAF1FF; border:1.5px solid #3A5A9A; }
   @media (min-width:760px) { section { display:grid; grid-template-columns:1fr 1fr; column-gap:12px; } section h2, section h3 { grid-column:1/-1; } }
+
+  .brand { display:flex; align-items:center; gap:12px; margin:0 0 14px; }
+  .brand img { width:46px; height:46px; border-radius:12px; }
+  .brand span { font-size:34px; font-weight:900; letter-spacing:-0.5px; color:#EAF1FF; }
+  h1 { font-size:24px; } h3 { color:#EAF1FF; font-size:18px; }
+  .tabs button { border:1.5px solid #24385C; background:#1B2D4F; padding:8px 15px; }
+  .tabs button::before { content:"\1F4CD  "; }
+  .tabs button.on { background:#1B2D4F; color:#EAF1FF; border-color:#8FB4FF; box-shadow:0 0 0 1px #8FB4FF inset; }
+  .cats { display:flex; gap:4px; overflow-x:auto; padding:12px 0 4px; scrollbar-width:none; }
+  .cats::-webkit-scrollbar { display:none; }
+  .cats button { flex:none; width:70px; background:none; border:0; color:#EAF1FF; font:12px/1.2 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; padding:0; }
+  .cats i { display:flex; align-items:center; justify-content:center; width:46px; height:46px; margin:0 auto 4px; border-radius:13px;
+            font-style:normal; font-size:22px; border:2px solid transparent; }
+  .cats button.on i { border-color:#EAF1FF; } .cats button.on { font-weight:700; }
+  .ev { align-items:center; gap:14px; padding:12px; border-radius:18px; margin:10px 0; background:var(--c,#1C3A7A); }
+  .ev img, .ev .noimg { width:63px; height:94px; border-radius:12px; }
+  .ev b { color:var(--t,#EAF1FF); font-size:17px; line-height:1.25; margin:3px 0 3px; }
+  .ev small { color:var(--s,#B7CEFF); font-size:13.5px; }
+  .pills { display:flex !important; flex-direction:row !important; flex-wrap:wrap; gap:6px; align-self:flex-start; }
+  .pill { flex:none; }
+  .pill { font-size:11px; font-weight:700; border-radius:9px; padding:1px 8px; border:1.5px solid var(--a,#A9C6FF); color:var(--a,#A9C6FF); }
+  .pill.free { background:#7CF0C0; border-color:#7CF0C0; color:#0D1B33; }
 </style>
 <link rel="canonical" href="https://outtodayapp.github.io/things-to-do-ajman.html">
 </head>
 <body>
 <main>
+  <div class="brand"><img src="apple-touch-icon.png" alt=""><span>OutToday</span></div>
   <div class="getapp"><img src="apple-touch-icon.png" alt="OutToday app"><div><b>OutToday app</b>Events, deals &amp; places. All in one app.</div><span class="soon">Coming soon</span></div>
   <h1>Things to do in Ajman today &amp; this weekend</h1>
   <p class="date">Saturday 5 December · updated every day</p>
   <p><a class="share" href="https://wa.me/?text=Things%20to%20do%20in%20Ajman%3A%20https%3A//outtodayapp.github.io/things-to-do-ajman.html">Share on WhatsApp</a> <a class="share ghost" href="index.html">What's on today</a></p>
-  <nav class="tabs"></nav>
-  <section><h3>Today in Ajman</h3><a class="ev" href="e/event-768b15d4-a312-456e-b66c-3b920be66b82.html"><img src="img/festivals-1.jpg" alt="" loading="lazy"><span><b>Al Manama Festival (Ajman)</b><small>Wed 2 Dec 2026 – Sat 5 Dec 2026</small><small>Al Manamah Museum, Ajman</small></span></a><a class="ev" href="e/event-8b1c4b20-b9c6-43c3-8e12-d3541a2b18aa.html"><img src="img/xmas-73.jpg" alt="" loading="lazy"><span><b>Festive Afternoon Tea</b><small>Tue 1 Dec 2026 – Thu 31 Dec 2026 · 13:00</small><small>Al Sorfa Lobby Lounge · Starting from AED 140 per stand</small></span></a><h3>This weekend in Ajman</h3><a class="ev" href="e/event-31562be5-c9b1-4f1a-b623-e81b7b478417.html"><img src="img/festivals-1.jpg" alt="" loading="lazy"><span><b>Al Murabbaa Arts Festival</b><small>Thu 10 Dec 2026 – Mon 14 Dec 2026</small><small>Heritage District, Ajman</small></span></a><a class="ev" href="e/event-c8c6006b-eaa9-4954-b891-c4c65478114f.html"><img src="img/festivals-1.jpg" alt="" loading="lazy"><span><b>Emirates Villages Festivals: Masfout</b><small>Fri 11 Dec 2026 – Mon 21 Dec 2026</small><small>Masfout · Free</small></span></a><a class="ev" href="e/event-e4838733-2f35-48e9-8ea1-b10f33b0bfab.html"><span class="noimg">🎭</span><span><b>Piece of Me (Almurabbaa Arts Festival 2026)</b><small>Thu 10 Dec 2026 – Mon 14 Dec 2026</small><small>Heritage District, Ajman</small></span></a><a class="ev" href="e/event-9e448eb6-ae85-407e-8184-b25b66645c27.html"><img src="img/arabic-60.jpg" alt="" loading="lazy"><span><b>Ajman&#x27;s Date with Authentic Tarab</b><small>Fri 11 Dec 2026 · 21:00</small><small>Ajman Museum · 250.00 AED</small></span></a><a class="ev" href="e/event-6c498d35-2af3-49e0-992c-0159a16e72ed.html"><img src="img/golf-51.jpg" alt="" loading="lazy"><span><b>Al Zorah Golf &amp; Yacht Club Amateur Open</b><small>Fri 11 Dec 2026 – Sun 13 Dec 2026</small><small>Al Zorah Golf &amp; Yacht Club · Full Member: AED 200</small></span></a><h3>With the kids</h3><a class="ev" href="e/event-37aa9ce7-b3ff-4ace-a230-992a2093a983.html"><img src="img/xmas-73.jpg" alt="" loading="lazy"><span><b>Christmas Tree Lighting Ceremony</b><small>Tue 8 Dec 2026 · 18:00</small><small>Bahi Ajman Palace Hotel</small></span></a></section>
+  <nav class="cats"><button class="on" data-k="all"><i style="background:#1B2D4F;border-color:#EAF1FF">✨</i>All</button><button data-k="festivals"><i style="background:#7A1F5C">🎉</i>Festivals</button><button data-k="food"><i style="background:#7A2327">🍽️</i>Food</button><button data-k="culture"><i style="background:#1C3A7A">🎨</i>Art</button><button data-k="music"><i style="background:#46308F">🎵</i>Music</button><button data-k="sport"><i style="background:#0F5A44">🏅</i>Sport</button><button data-k="family"><i style="background:#33425A">👨‍👩‍👧</i>Family</button></nav>
+  <section><h3>Today in Ajman</h3><a class="ev" data-k="festivals" style="--c:#7A1F5C;--t:#FFEAF6;--s:#FFBFE3;--a:#FFADDB" href="e/event-768b15d4-a312-456e-b66c-3b920be66b82.html"><img src="img/festivals-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Festivals</span></span><b>Al Manama Festival (Ajman)</b><small>Wed 2 Dec 2026 – Sat 5 Dec 2026</small><small>Al Manamah Museum, Ajman</small></span></a><a class="ev" data-k="food" style="--c:#7A2327;--t:#FFECEC;--s:#FFC4C6;--a:#FFB3B6" href="e/event-8b1c4b20-b9c6-43c3-8e12-d3541a2b18aa.html"><img src="img/xmas-73.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Food</span></span><b>Festive Afternoon Tea</b><small>Tue 1 Dec 2026 – Thu 31 Dec 2026 · 13:00</small><small>Al Sorfa Lobby Lounge · Starting from AED 140 per stand</small></span></a><h3>This weekend in Ajman</h3><a class="ev" data-k="culture" style="--c:#1C3A7A;--t:#EAF1FF;--s:#B7CEFF;--a:#A9C6FF" href="e/event-31562be5-c9b1-4f1a-b623-e81b7b478417.html"><img src="img/festivals-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Art</span></span><b>Al Murabbaa Arts Festival</b><small>Thu 10 Dec 2026 – Mon 14 Dec 2026</small><small>Heritage District, Ajman</small></span></a><a class="ev" data-k="festivals" style="--c:#7A1F5C;--t:#FFEAF6;--s:#FFBFE3;--a:#FFADDB" href="e/event-c8c6006b-eaa9-4954-b891-c4c65478114f.html"><img src="img/festivals-1.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Festivals</span><span class="pill free">FREE</span></span><b>Emirates Villages Festivals: Masfout</b><small>Fri 11 Dec 2026 – Mon 21 Dec 2026</small><small>Masfout · Free</small></span></a><a class="ev" data-k="culture" style="--c:#1C3A7A;--t:#EAF1FF;--s:#B7CEFF;--a:#A9C6FF" href="e/event-e4838733-2f35-48e9-8ea1-b10f33b0bfab.html"><span class="noimg">🎭</span><span><span class="pills"><span class="pill">Art</span></span><b>Piece of Me (Almurabbaa Arts Festival 2026)</b><small>Thu 10 Dec 2026 – Mon 14 Dec 2026</small><small>Heritage District, Ajman</small></span></a><a class="ev" data-k="music" style="--c:#46308F;--t:#F0EBFF;--s:#CFC2FF;--a:#C0B0FF" href="e/event-9e448eb6-ae85-407e-8184-b25b66645c27.html"><img src="img/arabic-60.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Music</span></span><b>Ajman&#x27;s Date with Authentic Tarab</b><small>Fri 11 Dec 2026 · 21:00</small><small>Ajman Museum · 250.00 AED</small></span></a><a class="ev" data-k="sport" style="--c:#0F5A44;--t:#E6FBF3;--s:#A8E8D0;--a:#8FE3C3" href="e/event-6c498d35-2af3-49e0-992c-0159a16e72ed.html"><img src="img/golf-51.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Sport</span></span><b>Al Zorah Golf &amp; Yacht Club Amateur Open</b><small>Fri 11 Dec 2026 – Sun 13 Dec 2026</small><small>Al Zorah Golf &amp; Yacht Club · Full Member: AED 200</small></span></a><h3>With the kids</h3><a class="ev" data-k="family" style="--c:#33425A;--t:#EDF2F9;--s:#C2CEDF;--a:#B3C1D6" href="e/event-37aa9ce7-b3ff-4ace-a230-992a2093a983.html"><img src="img/xmas-73.jpg" alt="" loading="lazy"><span><span class="pills"><span class="pill">Family</span></span><b>Christmas Tree Lighting Ceremony</b><small>Tue 8 Dec 2026 · 18:00</small><small>Bahi Ajman Palace Hotel</small></span></a></section>
   <div class="app"><b style="color:#EAF1FF">See everything in the OutToday app</b><br>All events, places, brunches, happy hours and day passes, with maps and filters. Coming soon to Google Play and the App Store.</div>
   <footer><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="https://www.instagram.com/outtodayapp">Instagram</a> · <a href="https://www.facebook.com/outtodayapp">Facebook</a></footer>
 </main>
@@ -59,6 +82,23 @@ document.querySelectorAll('.tabs button').forEach(function (b) {
     document.querySelectorAll('main section').forEach(function (s) { s.hidden = s.id !== b.dataset.c; });
   };
 });
+</script>
+<script>
+(function () {
+  function vis() { return Array.prototype.find.call(document.querySelectorAll('main section'), function (s) { return !s.hidden; }); }
+  function apply(c) {
+    document.querySelectorAll('.cats button').forEach(function (x) { x.classList.toggle('on', x.dataset.k === c); });
+    var sec = vis(); if (!sec) return;
+    sec.querySelectorAll('.ev').forEach(function (a) { a.hidden = c !== 'all' && a.dataset.k !== c; });
+    sec.querySelectorAll('h3').forEach(function (h) {
+      var n = h.nextElementSibling, any = false;
+      while (n && n.tagName !== 'H3') { if (n.classList.contains('ev') && !n.hidden) any = true; n = n.nextElementSibling; }
+      h.hidden = !any;
+    });
+  }
+  document.querySelectorAll('.cats button').forEach(function (b) { b.onclick = function () { apply(b.dataset.k); }; });
+  document.querySelectorAll('.tabs button').forEach(function (b) { b.addEventListener('click', function () { apply('all'); }); });
+})();
 </script>
 </body>
 </html>
