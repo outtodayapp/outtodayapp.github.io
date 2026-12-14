@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Sitemap: https://outtodayapp.github.io/sitemap_index.xml
 Sitemap: https://outtodayapp.github.io/sitemap.xml
