@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="favicon.png"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OutToday · TikTok publishing</title>
+<link rel="preload" href="/fonts/Gelasio-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Gelasio;src:url(/fonts/Gelasio-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+body{margin:0;background:#112141;color:#EAF1FF;font:16px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:560px;margin:0 auto;padding:28px 20px 60px}
+h1,h2{font-family:Gelasio,Georgia,serif;font-weight:600;margin:0}
+h1{font-size:30px} h2{font-size:21px;margin-bottom:10px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:6px} header img{width:48px;height:48px;border-radius:11px}
+.muted{color:#9FB3D6;font-size:14px}
+.card{background:#1A2E55;border:1px solid #2C4677;border-radius:18px;padding:18px;margin-top:18px}
+.acct{display:flex;align-items:center;gap:12px} .acct img{width:44px;height:44px;border-radius:50%;background:#0D1B33}
+button{font-weight:600;font-size:16px;line-height:1;font-family:inherit;border:0;border-radius:12px;padding:14px 18px;cursor:pointer;width:100%;margin-top:14px}
+.tt{background:#fff;color:#111} .go{background:#8FB4FF;color:#0D1B33} button:disabled{opacity:.5;cursor:default}
+video{width:100%;max-height:420px;border-radius:14px;background:#000;margin-top:6px}
+.ok{color:#9BE3B5} .err{color:#FFB0A8} .badge{display:inline-block;font-size:12px;padding:3px 9px;border-radius:20px;background:#F5C26B;color:#3A2A00;margin-left:6px}
+ol{padding-left:20px;color:#C9D6EE} a{color:#8FB4FF}
+</style></head><body><main>
+<header><img src="apple-touch-icon.png" alt=""><strong>OutToday</strong><span id="envb"></span></header>
+<h1>TikTok publishing</h1>
+<p class="muted">Private page for the OutToday team. Posts are sent only to OutToday's own TikTok account, as drafts, after the team has approved them.</p>
+
+<div class="card" id="acctCard">
+  <h2>1. TikTok account</h2>
+  <div id="acct" class="muted">Checking…</div>
+  <button class="tt" id="connect" hidden>Continue with TikTok</button>
+</div>
+
+<div class="card">
+  <h2>2. Approved post</h2>
+  <p class="muted" id="cap">This weekend in the UAE · approved by the OutToday team</p>
+  <video id="vid" src="tiktok/latest.mp4" controls playsinline muted preload="metadata"></video>
+  <button class="go" id="send" disabled>Send to TikTok as a draft</button>
+  <div id="sendMsg" class="muted" style="margin-top:12px"></div>
+</div>
+
+<div class="card">
+  <h2>3. Finish in TikTok</h2>
+  <ol><li>Open TikTok on the OutToday account.</li><li>Tap the inbox notification about the new draft.</li><li>Add a sound, check the caption and tap Post.</li></ol>
+</div>
+<p class="muted" style="margin-top:22px"><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+</main>
+<script>
+const FN='https://ibpuispeimyyqiailjfy.supabase.co/functions/v1/tiktok';
+const qs=new URLSearchParams(location.search);
+if(qs.get('env')) sessionStorage.setItem('tt_env',qs.get('env')==='sandbox'?'sandbox':'production');
+const ENV=sessionStorage.getItem('tt_env')||'production';
+if(ENV==='sandbox') document.getElementById('envb').innerHTML='<span class="badge">Sandbox</span>';
+const $=id=>document.getElementById(id);
+async function call(action,extra={}){const r=await fetch(FN,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,env:ENV,...extra})});const j=await r.json().catch(()=>({error:'Server error'}));if(!r.ok)throw new Error(j.error||('Error '+r.status));return j;}
+function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function showAcct(a){ if(a&&a.display_name!==undefined&&(a.connected!==false)){ $('acct').innerHTML='<div class="acct">'+(a.avatar_url?'<img src="'+esc(a.avatar_url)+'" alt="">':'')+'<div><b>'+esc(a.display_name)+'</b><div class="ok">Connected · '+esc((a.scope||'').replace(/,/g,', '))+'</div></div></div>'; $('connect').textContent='Reconnect TikTok'; $('send').disabled=false; } else { $('acct').textContent='No TikTok account connected yet.'; $('send').disabled=true; } $('connect').hidden=false; }
+$('connect').onclick=async()=>{ try{ const c=await call('config'); const st=crypto.randomUUID(); sessionStorage.setItem('tt_state',st);
+  const u='https://www.tiktok.com/v2/auth/authorize/?'+new URLSearchParams({client_key:c.client_key,scope:c.scope,response_type:'code',redirect_uri:c.redirect_uri,state:st}); location.href=u; }catch(e){ $('acct').innerHTML='<span class="err">'+esc(e.message)+'</span>'; } };
+$('send').onclick=async()=>{ $('send').disabled=true; $('sendMsg').textContent='Sending to TikTok…';
+  try{ const r=await call('upload'); $('sendMsg').innerHTML='Uploaded. Waiting for TikTok…';
+    for(let i=0;i<20;i++){ await new Promise(r=>setTimeout(r,3000)); const s=await call('check',{publish_id:r.publish_id});
+      if(s.status==='SEND_TO_USER_INBOX'||s.status==='PUBLISH_COMPLETE'){ $('sendMsg').innerHTML='<span class="ok">Done – the draft is in the OutToday TikTok inbox. Open TikTok to finish and post.</span>'; return; }
+      if(s.status==='FAILED'){ throw new Error('TikTok: '+(s.fail_reason||'failed')); } }
+    $('sendMsg').textContent='Sent. TikTok is still processing – check the inbox in a minute.';
+  }catch(e){ $('sendMsg').innerHTML='<span class="err">'+esc(e.message)+'</span>'; $('send').disabled=false; } };
+(async()=>{ try{
+  if(qs.get('code')){ const st=sessionStorage.getItem('tt_state'); history.replaceState(null,'',location.pathname);
+    if(!st||st!==qs.get('state')) throw new Error('Sign-in check failed. Please try again.');
+    $('acct').textContent='Connecting…'; showAcct(await call('exchange',{code:qs.get('code')})); return; }
+  if(qs.get('error')){ history.replaceState(null,'',location.pathname); throw new Error('TikTok: '+(qs.get('error_description')||qs.get('error'))); }
+  showAcct(await call('status'));
+}catch(e){ $('acct').innerHTML='<span class="err">'+esc(e.message)+'</span>'; $('connect').hidden=false; } })();
+</script></body></html>
