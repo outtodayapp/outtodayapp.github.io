@@ -51,7 +51,7 @@ async function call(action,extra={}){const ac=new AbortController();setTimeout((
 function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function showAcct(a){ if(a&&a.display_name!==undefined&&(a.connected!==false)){ $('acct').innerHTML='<div class="acct">'+(a.avatar_url?'<img src="'+esc(a.avatar_url)+'" alt="">':'')+'<div><b>'+esc(a.display_name)+'</b><div class="ok">Connected · '+esc((a.scope||'').replace(/,/g,', '))+'</div></div></div>'; $('connect').textContent='Reconnect TikTok'; $('send').disabled=false; } else { $('acct').textContent='No TikTok account connected yet.'; $('send').disabled=true; } $('connect').hidden=false; }
 $('connect').onclick=async()=>{ try{ const c=await call('config'); const st=crypto.randomUUID(); sessionStorage.setItem('tt_state',st);
-  const u='https://www.tiktok.com/v2/auth/authorize/?'+new URLSearchParams({client_key:c.client_key,scope:c.scope,response_type:'code',redirect_uri:c.redirect_uri,state:st}); location.href=u; }catch(e){ $('acct').innerHTML='<span class="err">'+esc(e.message)+'</span>'; } };
+  const u='https://www.tiktok.com/v2/auth/authorize/?'+new URLSearchParams({client_key:c.client_key,scope:c.scope,response_type:'code',redirect_uri:c.redirect_uri,state:st,disable_auto_auth:'1'}); location.href=u; }catch(e){ $('acct').innerHTML='<span class="err">'+esc(e.message)+'</span>'; } };
 $('send').onclick=async()=>{ $('send').disabled=true; $('sendMsg').textContent='Sending to TikTok…';
   try{ const r=await call('upload'); $('sendMsg').innerHTML='Uploaded. Waiting for TikTok…';
     for(let i=0;i<20;i++){ await new Promise(r=>setTimeout(r,3000)); let s={}; try{ s=await call('check',{publish_id:r.publish_id}); }catch(e){ continue; }
